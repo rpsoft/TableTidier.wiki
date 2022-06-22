@@ -4,6 +4,6 @@
 
 **Getting Started**
 
-* Install Dependencies
+* [Install Dependencies](https://github.com/rpsoft/TableTidier/wiki/Install-Dependencies)
 * Clone Repository
 
