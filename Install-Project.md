@@ -38,3 +38,45 @@ cp config_example.json config.json
 
 Edit `config.json`
 
+```json
+{
+  "system_path": "/PATH_TO_TABLETIDIER/TableTidier/",
+  "tables_folder": "HTML_TABLES",
+  "tables_folder_override": "HTML_TABLES_OVERRIDE",
+  "tables_folder_deleted": "HTML_TABLES_DELETED",
+  "api_base_url": "/api",
+  "api_port": 6541,
+  "api_host" : "localhost",
+  "ui_port": 7531,
+  "ui_host": "localhost",
+  "db" : {
+    "user": "admin",
+    "password": "PASSWORD",
+    "host": "EXAMPLE.co.uk",
+    "port": 5432,
+    "database": "ihw_annotator",
+    "filename": "./dev.db"
+  },
+  "hashSecret": "something here",
+  "jwt": {
+    "SESSION_TOKEN_EXPIRATION_TIME": "16m",
+    "SESSION_TOKEN_REFRESH_TIME": 900000
+  }
+}
+```
+
+- **system_path**, project path.
+- **tables_folder, tables_folder_override** and **tables_folder_deleted**, where the tables are stored.
+- **api_base_url, api_port** and **api_host**, api sever config.
+- **ui_port** and **ui_host**, ui server config.
+- Data Base config:
+  - PostgresSQL
+     - **user, password, host, port** and **database**, PostgresSQL server configuration.
+  - SQLite
+     - **filename**, SQLite database file.
+- **jwt** (Json Web Token)
+  - **SESSION_TOKEN_EXPIRATION_TIME**, expiration time in minutes.
+  - **SESSION_TOKEN_REFRESH_TIME**, refresh time in milliseconds. This value has to be minor than expiration time to give time to refresh token.
+
+
+
