@@ -90,6 +90,8 @@ npm run gulpWatch
 
 **Run**
 
+In order to run the project we need to run api server and ui serve at the same time:
+
 ```bash
 # API Server
 cd Server
