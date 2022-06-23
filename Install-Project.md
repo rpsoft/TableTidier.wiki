@@ -92,11 +92,13 @@ npm run gulpWatch
 
 ```bash
 # API Server
+cd Server
 node build/index.js
 ```
 
 ```bash
 # UI
+cd UI
 # Run for development
 API_DOMAIN=localhost API_PORT=6541 API_BASE=/api UI_DOMAIN=localhost UI_PORT=7531 node server
 
