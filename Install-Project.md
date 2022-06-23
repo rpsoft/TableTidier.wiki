@@ -29,10 +29,10 @@ mkdir HTML_TABLES HTML_TABLES_OVERRIDE HTML_TABLES_DELETED
 **Configure Project**
 
 Project uses a config file at `Project_Folder/Server/config.json`.<br>
-Create `Project_Folder/Server/config.json` or use `Project_Folder/Server/config_example.json)` as template.
+Create `Project_Folder/Server/config.json` or using `Project_Folder/Server/config_example.json)` as template.
 
 ```bash
-# Use Project_Folder/Server/config_example.json as template
+# Using Project_Folder/Server/config_example.json as template
 cp config_example.json config.json
 ```
 
