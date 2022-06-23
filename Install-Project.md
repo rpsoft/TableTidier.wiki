@@ -1,6 +1,6 @@
 **Clone Project**
 
-Go to project's folder and clone the project:
+Go to project's folder and clone it:
 
 ```bash
 git clone https://github.com/rpsoft/TableTidier.git
@@ -16,5 +16,25 @@ npm i
 # Install UI Dependencies
 cd ../UI
 npm i
-
 ```
+
+**Create Folder Tables**
+
+```bash
+# Use Project_Folder/Server/config_example.json as template
+cp Server
+mkdir HTML_TABLES HTML_TABLES_OVERRIDE HTML_TABLES_DELETED
+```
+
+**Configure Project**
+
+Project uses a config file `Project_Folder/Server/config.json`<br>
+Create `Project_Folder/Server/config.json` or use `Project_Folder/Server/config_example.json)` as template.
+
+```bash
+# Use Project_Folder/Server/config_example.json as template
+cp config_example.json config.json
+```
+
+Edit `config.json`
+
