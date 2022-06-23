@@ -78,5 +78,14 @@ Edit `config.json`
   - **SESSION_TOKEN_EXPIRATION_TIME**, expiration time in minutes.
   - **SESSION_TOKEN_REFRESH_TIME**, refresh time in milliseconds. This value has to be minor than expiration time to give time to refresh token.
 
+**Build**
+
+The build process will generate `Project_Folder/Server/build` for API Server 
+
+```bash
+# Gulp will generate `Project_Folder/Server/build` folder
+cp Server
+npm run gulpWatch
+```
 
 
