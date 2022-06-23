@@ -1,6 +1,8 @@
 **Install Nodejs**
 
 Node.js is designed to build scalable network applications using an asynchronous event-driven JavaScript runtime.
+<br>
+TableTidier uses NodeJS v16.
 
 >[**nodejs** download](https://nodejs.org/en/download/)
 
