@@ -92,7 +92,7 @@ npm run gulpWatch
 
 ```bash
 # API Server
-DEBUG=sniffer node build/index.js
+node build/index.js
 ```
 
 ```bash
