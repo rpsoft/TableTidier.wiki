@@ -1,6 +1,6 @@
 **Clone Project**
 
-Go to project's folder clone the project:
+Go to project's folder and clone the project:
 
 ```bash
 git clone https://github.com/rpsoft/TableTidier.git
