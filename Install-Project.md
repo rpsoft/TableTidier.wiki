@@ -18,7 +18,7 @@ cd ../UI
 npm i
 ```
 
-**Create Folder Tables**
+**Create Folders for Tables**
 
 ```bash
 # Use Project_Folder/Server/config_example.json as template
